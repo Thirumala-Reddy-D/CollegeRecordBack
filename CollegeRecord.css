@@ -63,7 +63,6 @@
             height:45vh;
             width:120%;
             margin:20% 20%;
-            border:1px solid red;
             padding:3px 3px 3px 5px;
             background-color: white;
         }
@@ -93,4 +92,5 @@
         #by{
             font-size:large;
             margin:7% 0 0 55%;
+
         }
